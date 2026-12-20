@@ -2,7 +2,7 @@
 
 Source assets for the jgus-org GitHub organization profile and Pages site. Nix generates the static site and raster variants from the source artwork.
 
-Edit [`logo/render.py`](logo/render.py), which derives the artwork from the supplied wordmark and uses Outfit 600 from [Fontsource Outfit 5.1.1](https://www.npmjs.com/package/@fontsource/outfit/v/5.1.1) ([pinned WOFF2](https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.1.1/files/outfit-latin-600-normal.woff2)). SVGs contain font outlines on a white background; wordmark PNGs use the tight export crop and width sizes, while square avatar PNGs preserve the artwork proportions. The font is fetched during the build and is not checked in.
+Edit [`logo/render.py`](logo/render.py), which derives the artwork from the supplied wordmark and uses Outfit 600 from [Fontsource Outfit 5.1.1](https://www.npmjs.com/package/@fontsource/outfit/v/5.1.1) ([pinned WOFF2](https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.1.1/files/outfit-latin-600-normal.woff2)). SVGs contain font outlines on a white background; wordmark PNGs use the full SVG canvas at the listed widths, while square avatar PNGs preserve the artwork proportions. The font is fetched during the build and is not checked in.
 
 The generated site contains:
 
